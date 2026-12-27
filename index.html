@@ -1,418 +1,260 @@
-﻿<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Anna Stefaniv Oickle | Portfolio</title>
-  <link rel="stylesheet" href="styles.css">
-
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
-    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
-    crossorigin="anonymous" referrerpolicy="no-referrer">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
-    rel="stylesheet">
-
-  <script defer src="tech_pills.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anna Stefaniv Oickle</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=DM+Sans:wght@400;500;600&amp;family=Pixelify+Sans:wght@400;500&amp;family=Press+Start+2P&amp;display=swap">
+<style>
+body{margin:0}
+/* On anything wider than a phone the page is drawn at 90%. To change the size, edit --scale. */
+:root{--scale:1;--vw:calc(1vw / var(--scale))}
+@media (min-width:700px){:root{--scale:.9}}
+#top{zoom:var(--scale)}
+a{color:#33292F}a:hover{color:#A3452A}
+.dusk{background:#2A2355 url('img/dusk.png') center bottom / max(100%,1440px) auto no-repeat}
+a:focus-visible,button:focus-visible{outline:3px solid #C9603F;outline-offset:3px}
+</style>
 </head>
-
 <body>
+<div id="top" style="background:#EFEBDE;color:#33292F;font-family:'DM Sans',system-ui,sans-serif;font-size:17px;line-height:1.5;overflow:hidden">
 
-  <header id="header">
-
-    <h1>Anna Stefaniv Oickle</h1>
-
-    <div class="social-buttons">
-      <a href="https://www.linkedin.com/in/anna-stefaniv/" target="_blank" class="social-button" aria-label="LinkedIn">
-        <i class="fa-brands fa-linkedin"></i>
-      </a>
-      <a href="https://github.com/anna-st-40/" target="_blank" class="social-button" aria-label="GitHub">
-        <i class="fa-brands fa-github"></i>
-      </a>
-      <a href="https://www.youtube.com/@AnnaCodesStuff?sub_confirmation=1" target="_blank" class="social-button"
-        aria-label="YouTube">
-        <i class="fa-brands fa-youtube"></i>
-      </a>
-    </div>
-
-    <!-- <nav>
-      <ul>
-        <li><a href="#about">About</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav> -->
-
-  </header>
-
-  <!-- About Section -->
-  <section id="about">
-    <p>Hello! I'm Anna, a junior Computer Science student with a minor in Mathematics. I'm interested in software
-      engineering, with a particular focus on desktop, web, and mobile app development.</p>
-  </section>
-
-  <!-- Skills Section -->
-  <section id="skills">
-    <div class="skill-category">
-      <h3>Programming Languages</h3>
-      <ul class="skills-list">
-        <li>
-          <img src="assets/icons/swift.svg" alt="Swift Icon">
-          <p>Swift</p>
-        </li>
-        <li>
-          <img src="assets/icons/dart.svg" alt="Dart Icon">
-          <p>Dart</p>
-        </li>
-        <li>
-          <img src="assets/icons/python.svg" alt="Python Icon">
-          <p>Python</p>
-        </li>
-        <li>
-          <img src="assets/icons/cpp.svg" alt="C++ Icon">
-          <p>C++</p>
-        </li>
-        <li>
-          <img src="assets/icons/js.svg" alt="JavaScript Icon">
-          <p>JavaScript</p>
-        </li>
-      </ul>
-    </div>
-
-    <div class="skill-category">
-      <h3>Mobile Development</h3>
-      <ul class="skills-list">
-        <li><img src="assets/icons/swiftui.svg" alt="SwiftUI Icon">
-          <p>SwiftUI</p>
-        </li>
-        <li><img src="assets/icons/flutter.svg" alt="Flutter Icon">
-          <p>Flutter</p>
-        </li>
-      </ul>
-    </div>
-
-    <div class="skill-category">
-      <h3>Web Development</h3>
-      <ul class="skills-list">
-        <li><img src="assets/icons/react.png" alt="React Icon">
-          <p>React</p>
-        </li>
-        <li><img src="assets/icons/flask.svg" alt="Flask Icon">
-          <p>Flask</p>
-        </li>
-        <li><img src="assets/icons/playwright.svg" alt="Playwright Icon">
-          <p>Playwright</p>
-        </li>
-      </ul>
-    </div>
-
-    <div class="skill-category">
-      <h3>Tools & Platforms</h3>
-      <ul class="skills-list">
-        <li><img src="assets/icons/git.svg" alt="Git Icon">
-          <p>Git</p>
-        </li>
-        <li><img src="assets/icons/github.svg" alt="GitHub Icon">
-          <p>GitHub</p>
-        </li>
-        <li><img src="assets/icons/gitlab.svg" alt="GitLab Icon">
-          <p>GitLab</p>
-        </li>
-        <!-- <li><img src="assets/icons/vscode.svg" alt="VS Code Icon">
-          <p>VS Code</p>
-        </li> -->
-      </ul>
-    </div>
-  </section>
-
-
-  <!-- Projects Section -->
-  <section id="projects">
-    <h2>Projects</h2>
-    <div class="project-list">
-
-      <!-- <div class="project">
-
-        <div class="project-image">
-          <img src="https://picsum.photos/400/200" alt="Project 1 Image">
-        </div>
-
-        <div class="project-description">
-
-          <div class="project-header">
-            <h3>Project 1</h3>
-            <div class="project-links">
-              <a href="https://github.com/anna-st-40/project1" target="_blank" class="project-link">
-                <i class="fa-brands fa-github"></i>
-              </a>
-              <a href="https://project1-demo.com" target="_blank" class="project-link">
-                <i class="fa-solid fa-arrow-up-right-from-square"></i>
-              </a>
-            </div>
+<section style="background:#EFEBDE;color:#33292F">
+  <div style="max-width:1344px;margin:0 auto;padding:22px clamp(20px,5*var(--vw),48px) 56px">
+    <header style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px;font-family:'Pixelify Sans',monospace;font-size:18px">
+      <nav style="display:flex;flex-wrap:wrap;gap:0 26px">
+        <a href="#projects" style="padding:11px 0;text-decoration:none;color:#33292F">Projects</a>
+        <a href="#videos" style="padding:11px 0;text-decoration:none;color:#33292F">Videos</a>
+        <a href="#contact" style="padding:11px 0;text-decoration:none;color:#33292F">Contact</a>
+      </nav>
+    </header>
+    <h1 style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:clamp(72px,17*var(--vw),246px);line-height:.84;letter-spacing:-.005em;color:#C9603F;margin:36px 0 0;white-space:nowrap">Hi, I'm Anna.</h1>
+    <div style="display:flex;flex-wrap:wrap;gap:32px 40px;align-items:flex-end">
+      <div style="flex:1 1 400px;align-self:stretch;display:flex;flex-direction:column;justify-content:space-between;gap:48px;padding-top:14px;padding-bottom:15px">
+        <div>
+          
+          <div style="margin:44px 0 0;max-width:440px;font-size:21px;line-height:1.45">I'm a software developer who has a habit of turning every minor inconvenience into an engineering project.<div><br></div><div>Sometimes I make videos about them.</div></div>
+          <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:28px">
+            <a href="#projects" style="padding:14px 20px;background:#A3452A;color:#FFFFFF;text-decoration:none;font-weight:600">See the projects</a>
+            <a href="https://www.youtube.com/@AnnaCodesStuff" target="_blank" rel="noopener" style="padding:12px 20px;border:2px solid #33292F;color:#33292F;text-decoration:none;font-weight:600">Watch on YouTube</a>
           </div>
-
-          <div class="project-technologies">
-
-            <span class="tech-pill python"></span>
-            <span class="tech-pill cpp"></span>
-            <span class="tech-pill dart"></span>
-            <span class="tech-pill js"></span>
-            <span class="tech-pill flutter"></span>
-            <span class="tech-pill playwright"></span>
-            <span class="tech-pill html/css"></span>
-            <span class="tech-pill scikit-learn"></span>
-
-          </div>
-
-          <hr>
-
-          <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
-
         </div>
-      </div> -->
-
-      <div class="project"> <!-- Lensly -->
-
-        <div class="project-image">
-          <img src="/assets/images/lensly.png" alt="Lensly App Image">
-        </div>
-
-        <div class="project-description">
-
-          <div class="project-header">
-            <h3>Lensly - iOS App</h3>
-            <div class="project-links">
-
-              <a href="https://apps.apple.com/us/app/lensly-contact-lens-tracker/id6749588331" target="_blank" class="project-link">
-                <i class="fa-solid fa-arrow-up-right-from-square"></i>
-              </a>
-
-            </div>
-          </div>
-
-          <div class="project-technologies">
-            <span class="tech-pill swift"></span>
-            <span class="tech-pill swiftui"></span>
-          </div>
-
-          <hr>
-
-          <p>
-            Lensly is a native iOS app that helps users easily keep track of their contact lens replacement 
-            schedule. It allows users to easily see how much time is left until their next replacement, track 
-            their past lens changes, and even keep track of stock to ensure they never run out.
-            <br><br>
-            This app was built using Swift and SwiftUI, implementing modern iOS development practices and MVVM architecture.
-          </p>
-
-        </div>
-
+        <nav aria-label="On this page">
+          <p style="margin:0 0 6px;font-family:'Pixelify Sans',monospace;font-size:17px;color:#5F6A5E">Pick a room</p>
+          <ul style="list-style:none;margin:0;padding:0;border-top:2px solid #CFC9B4">
+        <li><a href="#videos" data-room="studio" style="display:flex;align-items:baseline;gap:14px;padding:9px 0;border-bottom:2px solid #CFC9B4;text-decoration:none;color:#33292F"><span style="flex:0 0 46px;font-family:'Pixelify Sans',monospace;font-size:17px;color:#A3452A">3</span><span style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:25px;line-height:1;letter-spacing:.02em;white-space:nowrap">The Studio</span><span style="margin-left:auto;font-size:15px;color:#5F6A5E;text-align:right">videos I make</span></a></li>
+        <li><a href="#projects" data-room="workshop" style="display:flex;align-items:baseline;gap:14px;padding:9px 0;border-bottom:2px solid #CFC9B4;text-decoration:none;color:#33292F"><span style="flex:0 0 46px;font-family:'Pixelify Sans',monospace;font-size:17px;color:#A3452A">2A</span><span style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:25px;line-height:1;letter-spacing:.02em;white-space:nowrap">The Workshop</span><span style="margin-left:auto;font-size:15px;color:#5F6A5E;text-align:right">things I build</span></a></li>
+        <li><a href="#homelab" data-room="server" style="display:flex;align-items:baseline;gap:14px;padding:9px 0;border-bottom:2px solid #CFC9B4;text-decoration:none;color:#33292F"><span style="flex:0 0 46px;font-family:'Pixelify Sans',monospace;font-size:17px;color:#A3452A">2B</span><span style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:25px;line-height:1;letter-spacing:.02em;white-space:nowrap">The Server Room</span><span style="margin-left:auto;font-size:15px;color:#5F6A5E;text-align:right">things I self-host</span></a></li>
+        <li><a data-room="library" style="display:flex;align-items:baseline;gap:14px;padding:9px 0;border-bottom:2px solid #CFC9B4;text-decoration:none;color:#33292F"><span style="flex:0 0 46px;font-family:'Pixelify Sans',monospace;font-size:17px;color:#A3452A">1A</span><span style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:25px;line-height:1;letter-spacing:.02em;white-space:nowrap">The Library</span><span style="margin-left:auto;font-size:15px;color:#5F6A5E;text-align:right">things I've learned and collected</span></a></li>
+        <li><a data-room="living" style="display:flex;align-items:baseline;gap:14px;padding:9px 0;border-bottom:2px solid #CFC9B4;text-decoration:none;color:#33292F"><span style="flex:0 0 46px;font-family:'Pixelify Sans',monospace;font-size:17px;color:#A3452A">1B</span><span style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:25px;line-height:1;letter-spacing:.02em;white-space:nowrap">The Living Room</span><span style="margin-left:auto;font-size:15px;color:#5F6A5E;text-align:right">a little about me</span></a></li>
+          </ul>
+        </nav>
       </div>
-
-      <div class="project"> <!-- InboxWhiz -->
-
-        <div class="project-image">
-          <img src="/assets/images/inboxwhiz.png" alt="InboxWhiz Image">
-        </div>
-
-        <div class="project-description">
-
-          <div class="project-header">
-            <h3>InboxWhiz - Chrome Extension</h3>
-            <div class="project-links">
-
-              <a href="https://youtu.be/CMItVMJnNik?si=P-3SrQpJSbml9Nga" target="_blank" class="project-link"
-                aria-label="Youtube link">
-                <i class="fa-brands fa-youtube"></i>
-              </a>
-
-              <a href="https://github.com/InboxWhiz/gmail-declutter-extension" target="_blank" class="project-link"
-                aria-label="GitHub link">
-                <i class="fa-brands fa-github"></i>
-              </a>
-
-              <a href="https://www.inboxwhiz.net/" target="_blank" class="project-link">
-                <i class="fa-solid fa-arrow-up-right-from-square"></i>
-              </a>
-            </div>
-          </div>
-
-          <div class="project-technologies">
-
-            <span class="tech-pill ts"></span>
-            <span class="tech-pill react"></span>
-            <span class="tech-pill playwright"></span>
-
-          </div>
-
-          <hr>
-
-          <p>
-            InboxWhiz is a Chrome extension designed to help users declutter their Gmail inboxes.
-            It provides features such as bulk email management, automatic unsubscription, and efficient email sorting,
-            all while maintaining user privacy by processing and storing data only locally in the browser.
-            <br><br>
-            The extension was built using React with Typescript for the front-end, with integration of the Gmail API
-            to enable seamless email management. We also used Playwright for end-to-end testing.
-          </p>
-
-        </div>
+      <div style="flex:0 1 780px;position:relative;margin-top:clamp(-189px,calc(462px - 45*var(--vw)),0px);margin-right:-24px">
+        <img src="img/house.png" alt="Pixel art house in cutaway with Anna in each of five rooms: a video studio, a workshop, a server room, a library and a living room. A mailbox stands outside the front door." style="display: block; width: 780px; max-width: 100%; height: auto; image-rendering: pixelated">
+        <a href="#videos" aria-label="The Studio" data-room="studio" style="position:absolute;left:27.69%;top:26.45%;width:39.23%;height:15.81%;box-sizing:border-box;border:4px solid var(--room-studio,transparent)"></a>
+        <a href="#projects" aria-label="The Workshop" data-room="workshop" style="position:absolute;left:19.23%;top:47.10%;width:29.23%;height:18.71%;box-sizing:border-box;border:4px solid var(--room-workshop,transparent)"></a>
+        <a href="#homelab" aria-label="The Server Room" data-room="server" style="position:absolute;left:51.54%;top:47.10%;width:29.23%;height:18.71%;box-sizing:border-box;border:4px solid var(--room-server,transparent)"></a>
+        <a aria-label="The Library" data-room="library" style="position: absolute; left: 16.15%; top: 71.61%; width: 35.38%; height: 20.00%; box-sizing: border-box; border: 4px solid var(--room-library,transparent)"></a>
+        <a aria-label="The Living Room" data-room="living" style="position:absolute;left:53.85%;top:71.61%;width:23.08%;height:20.00%;box-sizing:border-box;border:4px solid var(--room-living,transparent)"></a>
+        <a href="#contact" aria-label="Mailbox: contact me" data-room="mailbox" style="position:absolute;left:87.69%;top:79.68%;width:11.15%;height:12.90%;box-sizing:border-box;border:4px solid var(--room-mailbox,transparent)"></a>
       </div>
-
-      <div class="project"> <!-- Tank Monitor -->
-
-        <div class="project-image">
-          <img src="/assets/images/oap_tank_monitor.png" alt="Tank Monitor Image">
-        </div>
-
-        <div class="project-description">
-
-          <div class="project-header">
-            <h3>OAP Tank Monitor</h3>
-            <div class="project-links">
-
-              <a href="https://github.com/Open-Acidification/TankController" target="_blank" class="project-link"
-                aria-label="GitHub link">
-                <i class="fa-brands fa-github"></i>
-              </a>
-
-              <a href="https://oap.cs.wallawalla.edu/" target="_blank" class="project-link" aria-label="Demo link">
-                <i class="fa-solid fa-arrow-up-right-from-square"></i>
-              </a>
-
-            </div>
-          </div>
-
-          <div class="project-technologies">
-
-            <span class="tech-pill flutter"></span>
-            <span class="tech-pill dart"></span>
-
-          </div>
-
-          <hr>
-
-          <p>
-            <a href="https://open-acidification.github.io" target="_blank">Open Acidification Project (OAP)</a>
-            aims to create low-cost, open-source tools to conduct ocean acidification research.
-            The project is being developed by students and faculty at Walla Walla University.
-            <br><br>
-            My contribution to this project is a Flutter app for monitoring the research tanks and visualizing the
-            collected data.
-            The app provides real-time updates and historical data analysis to help researchers track and manage the
-            conditions within the tanks effectively.
-          </p>
-
-        </div>
-
-      </div>
-
-      <div class="project"> <!-- Image Tiling -->
-
-        <div class="project-image">
-          <img src="/assets/images/image_tiling.png" alt="Image Tiling Project Image">
-        </div>
-
-        <div class="project-description">
-
-          <div class="project-header">
-            <h3>Image Tiling</h3>
-            <div class="project-links">
-
-              <a href="https://github.com/anna-st-40/image_tiling" target="_blank" class="project-link"
-                aria-label="GitHub link">
-                <i class="fa-brands fa-github"></i>
-              </a>
-
-              <a href="https://anna-st-40.github.io/image_tiling/" target="_blank" class="project-link"
-                aria-label="Demo link">
-                <i class="fa-solid fa-arrow-up-right-from-square"></i>
-              </a>
-
-            </div>
-          </div>
-
-          <div class="project-technologies">
-
-            <span class="tech-pill python"></span>
-            <span class="tech-pill flask"></span>
-            <span class="tech-pill scikit-learn"></span>
-            <span class="tech-pill html/css"></span>
-            <span class="tech-pill js"></span>
-
-          </div>
-
-          <hr>
-
-          <p>Python script processes images by pixelating them and reducing their color palette to a set of
-            user-specified colors using KMeans clustering and Euclidean distance within the RGB space. The goal is to
-            transform any image into a pattern that can be laid out with different colored tiles.
-            <br><br>
-            A Flask server is used to serve the image processing script as a web API, which is accessed by the front-end
-            (built with HTML/CSS/JS).
-          </p>
-
-        </div>
-
-      </div>
-
-      <div class="project"> <!-- YNAB Transaction Automation -->
-
-        <div class="project-image">
-          <img src="https://i.pinimg.com/564x/6e/76/03/6e76030ab65356d5c3d2fa13b5c59534.jpg" alt="YNAB Project Image">
-        </div>
-
-        <div class="project-description">
-
-          <div class="project-header">
-            <h3>YNAB Transaction Automation</h3>
-            <div class="project-links">
-              <a href="https://github.com/anna-st-40/ynab-rbcbankus-import" target="_blank" class="project-link"
-                aria-label="GitHub link">
-                <i class="fa-brands fa-github"></i>
-              </a>
-            </div>
-          </div>
-
-          <div class="project-technologies">
-
-            <span class="tech-pill python"></span>
-            <span class="tech-pill playwright"></span>
-
-          </div>
-
-          <hr>
-
-          <p>A Python script that automates the process of fetching transactions from
-            an RBC Bank (U.S) account to YNAB budgeting software, using the Playwright library for web automation.</p>
-
-        </div>
-
-      </div>
-
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- Contact Section -->
-  <section id="contact">
-    <h2>Contact Me</h2>
-    <p>If you'd like to connect or work together, feel free to reach out!</p>
-    <a href="mailto:anna.stefaniv.oickle@gmail.com" class="contact-button">Email Me</a>
-    <span>|</span>
-    <a href="https://www.linkedin.com/in/anna-stefaniv/" target="_blank" class="contact-button">LinkedIn</a>
+<section id="projects" style="padding:96px clamp(20px,5*var(--vw),48px) 0"><div style="max-width:1248px;margin:0 auto">
+  <div style="position:relative;display:flex;flex-wrap:wrap;align-items:flex-start;gap:8px 24px">
+    <span aria-hidden="true" style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:clamp(120px,15*var(--vw),216px);line-height:.8;color:transparent;-webkit-text-stroke:2px #CBC6B1;margin-left:-84px;letter-spacing:.02em">01</span>
+    <h2 style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:clamp(72px,11*var(--vw),158px);line-height:.86;letter-spacing:.005em;color:#6A8773;margin:0 0 0 -8px">Projects</h2>
+    <p style="flex:1 1 260px;margin:4px 0 0;border-top:2px solid #B9BFA9;padding-top:8px;display:flex;justify-content:space-between;gap:16px;font-family:'Pixelify Sans',monospace;font-size:17px;letter-spacing:.06em;color:#5F6A5E"><span>Four projects, up close</span></p>
+  </div>
+  <div style="display:flex;flex-wrap:wrap;gap:48px 32px;margin-top:56px;align-items:flex-start">
+    <article id="memoryvault" style="flex:1 1 756px;max-width:790px">
+      <div style="display:flex;gap:8px;align-items:flex-start"><img src="img/memory.png" alt="Pixel art: two people on a sofa watch an old home video of children flying a kite, with a search bar reading kite day" style="display:block;width:756px;max-width:100%;height:auto;image-rendering:pixelated;flex:0 1 auto;min-width:0"><div aria-hidden="true" style="display:flex;flex-direction:column;gap:5px;flex:none"><span style="display:block;width:18px;height:14px;background:#1D1735"></span><span style="display:block;width:18px;height:34px;background:#E9604F"></span><span style="display:block;width:18px;height:96px;background:#A8659A"></span></div></div>
+      <p style="margin:16px 0 0;font-family:'Pixelify Sans',monospace;font-size:17px;letter-spacing:.04em;color:#A3452A">MemoryVault <span style="color:#5F6A5E">/ open source</span></p>
+      <h3 style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:clamp(40px,8*var(--vw),64px);line-height:.98;letter-spacing:.01em;margin:6px 0 10px;text-wrap:balance">What if I could search my entire childhood?</h3>
+      <p style="margin:0;max-width:620px;font-size:19px">I built a self-hosted video library for years of video diaries, complete with automatic transcription, semantic search, and an interactive map that groups similar memories together.</p>
+      <p style="margin:10px 0 0;font-family:'Pixelify Sans',monospace;font-size:16px;color:#5F6A5E">Python, FastAPI, Docker, WhisperX</p>
+      <div style="display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:14px;font-weight:600;font-size:16px"><a href="https://www.youtube.com/playlist?list=PLMxvlZgcDLSk" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Watch the devlogs</a><a href="https://github.com/anna-st-40/memoryvault" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Source code</a></div>
+    </article>
+    <div style="flex:1 1 380px;max-width:426px;display:flex;flex-direction:column;gap:40px">
+      <article id="algopattern">
+        <img src="img/bus.png" alt="Pixel art: someone practising on a phone at a bus stop with five minutes on the clock" style="display:block;width:420px;max-width:100%;height:auto;image-rendering:pixelated;">
+        <p style="margin:16px 0 0;font-family:'Pixelify Sans',monospace;font-size:17px;letter-spacing:.04em;color:#A3452A">AlgoPattern <span style="color:#5F6A5E">/ mobile app</span></p>
+        <h3 style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:36px;line-height:.98;letter-spacing:.01em;margin:6px 0 10px;text-wrap:balance">Can interview practice fit into five spare minutes?</h3>
+        <p style="margin:0">A mobile app that teaches you to recognize LeetCode patterns through short, interactive exercises. Available on iOS and Android.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:14px;font-weight:600;font-size:16px"><a href="https://algopattern.app/" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Try the app</a></div>
+      </article>
+      <article id="gemdb">
+        <img src="img/gems.png" alt="Pixel art: a cave where glowing crystals form a rising bar chart" style="display:block;width:420px;max-width:100%;height:auto;image-rendering:pixelated;">
+        <p style="margin:16px 0 0;font-family:'Pixelify Sans',monospace;font-size:17px;letter-spacing:.04em;color:#A3452A">GemDB Stats <span style="color:#5F6A5E">/ professional work</span></p>
+        <h3 style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:36px;line-height:.98;letter-spacing:.01em;margin:6px 0 10px;text-wrap:balance">How do you make database performance understandable?</h3>
+        <p style="margin:0">A database monitoring tool I built an AI assistant into during my internship at GemTalk Systems.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:14px;font-weight:600;font-size:16px"><a href="https://www.youtube.com/watch?v=DCsP5PFCHWo" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Case study</a><a href="https://github.com/GemTalk/GemDB_Stats" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Source code</a></div>
+      </article>
+    </div>
+  </div>
+  <article id="homelab" style="margin-top:88px;scroll-margin-top:32px">
+    <div style="overflow:hidden"><img src="img/street.png" alt="Pixel art street: an office, an e-waste bin piled with old computers, a person wheeling some away, and a brick house with a server rack" style="display:block;width:1248px;max-width:100%;height:auto;image-rendering:pixelated;"></div>
+    <div style="display:flex;flex-wrap:wrap;gap:8px 48px;align-items:flex-start;margin-top:8px">
+      <div style="flex:1 1 760px"><p style="margin:16px 0 0;font-family:'Pixelify Sans',monospace;font-size:17px;letter-spacing:.04em;color:#A3452A">Home Lab</p><h3 style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:clamp(40px,8*var(--vw),58px);line-height:.98;letter-spacing:.01em;margin:6px 0 10px;text-wrap:balance">How much of the cloud can I replace with discarded computers?</h3></div>
+      <div style="flex:1 1 320px;padding-top:20px"><p style="margin:0;font-size:19px">The office was throwing out old machines. I took them home, and now they run my own projects.</p><div style="display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:14px;font-weight:600;font-size:16px"><a href="https://www.youtube.com/watch?v=alaKNJ9F9E4" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Watch the video</a></div></div>
+    </div>
+  </article>
+  <div id="more-projects" style="margin-top:112px;scroll-margin-top:32px">
+  <div style="display:flex;flex-wrap:wrap;align-items:flex-start;gap:8px 24px">
+    <h3 style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:clamp(48px,6*var(--vw),84px);line-height:.86;letter-spacing:.005em;color:#6A8773;margin:0">More projects</h3>
+    <p style="flex:1 1 260px;margin:4px 0 0;border-top:2px solid #B9BFA9;padding-top:8px;font-family:'Pixelify Sans',monospace;font-size:17px;letter-spacing:.06em;color:#5F6A5E">From the archive</p>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,264px),1fr));gap:56px 24px;margin-top:40px">
+      <article style="display:flex;flex-direction:column">
+        <div style="display:flex;align-items:flex-end;gap:8px;height:176px"><img src="img/lens.png" alt="Lensly" style="display:block;width:176px;max-width:100%;height:auto;image-rendering:pixelated;flex:none"></div>
+        <div style="margin-top:14px"><div aria-hidden="true" style="display:flex;flex-direction:row;gap:5px;flex:none"><span style="display:block;height:12px;width:14px;background:#33292F"></span><span style="display:block;height:12px;width:34px;background:#C9603F"></span><span style="display:block;height:12px;width:96px;background:#5FA6C4"></span></div></div>
+        <h4 style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:32px;line-height:1;letter-spacing:.01em;margin:14px 0 6px">Lensly</h4>
+        <p style="margin:0">I kept forgetting when to replace my contacts, so I built a better system.</p>
+        <p style="margin:8px 0 0;font-family:'Pixelify Sans',monospace;font-size:16px;color:#5F6A5E">iOS app</p>
+        <div style="display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:14px;font-weight:600;font-size:16px"><a href="https://apps.apple.com/us/app/lensly-contact-lens-tracker/id6749588331" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">App Store</a></div>
+      </article>
+      <article style="display:flex;flex-direction:column">
+        <div style="display:flex;align-items:flex-end;gap:8px;height:176px"><img src="img/mail.png" alt="InboxWhiz" style="display:block;width:176px;max-width:100%;height:auto;image-rendering:pixelated;flex:none"></div>
+        <div style="margin-top:14px"><div aria-hidden="true" style="display:flex;flex-direction:row;gap:5px;flex:none"><span style="display:block;height:12px;width:14px;background:#33292F"></span><span style="display:block;height:12px;width:34px;background:#F2C94C"></span><span style="display:block;height:12px;width:96px;background:#C9603F"></span></div></div>
+        <h4 style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:32px;line-height:1;letter-spacing:.01em;margin:14px 0 6px">InboxWhiz</h4>
+        <p style="margin:0">Can I automate my way out of an overflowing inbox?</p>
+        <p style="margin:8px 0 0;font-family:'Pixelify Sans',monospace;font-size:16px;color:#5F6A5E">Chrome extension, open source</p>
+        <div style="display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:14px;font-weight:600;font-size:16px"><a href="https://chromewebstore.google.com/detail/inboxwhiz-bulk-unsubscrib/bjcegpgebdbhkkhngbahpfjfolcmkpma" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Try it</a><a href="https://github.com/InboxWhiz/gmail-declutter-extension" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Code</a></div>
+      </article>
+      <article style="display:flex;flex-direction:column">
+        <div style="display:flex;align-items:flex-end;gap:8px;height:176px"><img src="img/octo.png" alt="OAP Tank Monitor" style="display:block;width:176px;max-width:100%;height:auto;image-rendering:pixelated;flex:none"></div>
+        <div style="margin-top:14px"><div aria-hidden="true" style="display:flex;flex-direction:row;gap:5px;flex:none"><span style="display:block;height:12px;width:14px;background:#E3CF9A"></span><span style="display:block;height:12px;width:34px;background:#F2955B"></span><span style="display:block;height:12px;width:96px;background:#3E93A6"></span></div></div>
+        <h4 style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:32px;line-height:1;letter-spacing:.01em;margin:14px 0 6px">OAP Tank Monitor</h4>
+        <p style="margin:0">Ocean acidification research, monitored remotely.</p>
+        <p style="margin:8px 0 0;font-family:'Pixelify Sans',monospace;font-size:16px;color:#5F6A5E">open-source contribution</p>
+        <div style="display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:14px;font-weight:600;font-size:16px"><a href="https://open-acidification.github.io/" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Learn more</a><a href="https://github.com/Open-Acidification/TankController" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Code</a></div>
+      </article>
+      <article style="display:flex;flex-direction:column">
+        <div style="display:flex;align-items:flex-end;gap:8px;height:176px"><img src="img/maps.png" alt="WWU Maps" style="display:block;width:176px;max-width:100%;height:auto;image-rendering:pixelated;flex:none"></div>
+        <div style="margin-top:14px"><div aria-hidden="true" style="display:flex;flex-direction:row;gap:5px;flex:none"><span style="display:block;height:12px;width:14px;background:#33292F"></span><span style="display:block;height:12px;width:34px;background:#C9603F"></span><span style="display:block;height:12px;width:96px;background:#97AE82"></span></div></div>
+        <h4 style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:32px;line-height:1;letter-spacing:.01em;margin:14px 0 6px">WWU Maps</h4>
+        <p style="margin:0">Find your way around campus with just a classroom number.</p>
+        <p style="margin:8px 0 0;font-family:'Pixelify Sans',monospace;font-size:16px;color:#5F6A5E">class team project</p>
+        <div style="display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:14px;font-weight:600;font-size:16px"><a href="https://github.com/wwu-cs450/WWU-Maps" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Code</a></div>
+      </article>
+      <article style="display:flex;flex-direction:column">
+        <div style="display:flex;align-items:flex-end;gap:8px;height:176px"><img src="img/nodes.png" alt="n8n YNAB Nodes" style="display:block;width:176px;max-width:100%;height:auto;image-rendering:pixelated;flex:none"></div>
+        <div style="margin-top:14px"><div aria-hidden="true" style="display:flex;flex-direction:row;gap:5px;flex:none"><span style="display:block;height:12px;width:14px;background:#F2C94C"></span><span style="display:block;height:12px;width:34px;background:#5FA6C4"></span><span style="display:block;height:12px;width:96px;background:#6F8C6E"></span></div></div>
+        <h4 style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:32px;line-height:1;letter-spacing:.01em;margin:14px 0 6px">n8n YNAB Nodes</h4>
+        <p style="margin:0">The budgeting app I use, plugged into n8n workflows.</p>
+        <p style="margin:8px 0 0;font-family:'Pixelify Sans',monospace;font-size:16px;color:#5F6A5E">n8n community node</p>
+        <div style="display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:14px;font-weight:600;font-size:16px"><a href="https://www.npmjs.com/package/n8n-nodes-ynab-api" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">npm</a><a href="https://github.com/anna-st-40/n8n-nodes-ynab" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Code</a></div>
+      </article><article style="display:flex;flex-direction:column">
+        <div style="display:flex;align-items:flex-end;gap:8px;height:176px"><img src="img/tile.png" alt="Image Tiling" style="display:block;width:176px;max-width:100%;height:auto;image-rendering:pixelated;flex:none"></div>
+        <div style="margin-top:14px"><div aria-hidden="true" style="display:flex;flex-direction:row;gap:5px;flex:none"><span style="display:block;height:12px;width:14px;background:#F9CC93"></span><span style="display:block;height:12px;width:34px;background:#4F7F8F"></span><span style="display:block;height:12px;width:96px;background:#F2955B"></span></div></div>
+        <h4 style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:32px;line-height:1;letter-spacing:.01em;margin:14px 0 6px">Image Tiling</h4>
+        <p style="margin:0">Any picture, rebuilt as a tile pattern in a few colours using k-means.</p>
+        <p style="margin:8px 0 0;font-family:'Pixelify Sans',monospace;font-size:16px;color:#5F6A5E">Python script + HTML interface<br></p>
+        <div style="display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:14px;font-weight:600;font-size:16px"><a href="https://anna-st-40.github.io/image_tiling/" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Try it</a><a href="https://github.com/anna-st-40/image_tiling" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Code</a></div>
+      </article>
+      <article style="display:flex;flex-direction:column">
+        <div style="display:flex;align-items:flex-end;gap:8px;height:176px"><img src="img/miselink.png" alt="MiseLink" style="display:block;width:176px;max-width:100%;height:auto;image-rendering:pixelated;flex:none"></div>
+        <div style="margin-top:14px"><div aria-hidden="true" style="display:flex;flex-direction:row;gap:5px;flex:none"><span style="display:block;height:12px;width:14px;background:#F2C94C"></span><span style="display:block;height:12px;width:34px;background:#6F8C6E"></span><span style="display:block;height:12px;width:96px;background:#C99A66"></span></div></div>
+        <h4 style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:32px;line-height:1;letter-spacing:.01em;margin:14px 0 6px">MiseLink</h4>
+        <p style="margin:0">Split one grocery order into the right budget categories.</p>
+        <p style="margin:8px 0 0;font-family:'Pixelify Sans',monospace;font-size:16px;color:#5F6A5E">Chrome extension, open source</p>
+        <div style="display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:14px;font-weight:600;font-size:16px"><a href="https://github.com/anna-st-40/mise-link" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Code</a></div>
+      </article>
+      <article style="display:flex;flex-direction:column">
+        <div style="display:flex;align-items:flex-end;gap:8px;height:176px"><img src="img/sudoku.png" alt="Sudoku Book Generator" style="display:block;width:176px;max-width:100%;height:auto;image-rendering:pixelated;flex:none"></div>
+        <div style="margin-top:14px"><div aria-hidden="true" style="display:flex;flex-direction:row;gap:5px;flex:none"><span style="display:block;height:12px;width:14px;background:#33292F"></span><span style="display:block;height:12px;width:34px;background:#F2C94C"></span><span style="display:block;height:12px;width:96px;background:#C9603F"></span></div></div>
+        <h4 style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:32px;line-height:1;letter-spacing:.01em;margin:14px 0 6px">Sudoku Book Generator</h4>
+        <p style="margin:0">Generate puzzles (without AI) into a PDF book, complete with solutions.</p>
+        <p style="margin:8px 0 0;font-family:'Pixelify Sans',monospace;font-size:16px;color:#5F6A5E">Python script</p>
+        <div style="display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:14px;font-weight:600;font-size:16px"><a href="https://github.com/anna-st-40/sudoku-book-generator" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Code</a></div>
+      </article>
+      
+  </div>
+  </div>
+</div></section>
 
-  </section>
+<section id="videos" style="margin-top:128px;background:#2A2355;color:#F3EFE2">
+  <div class="dusk" style="position:relative;image-rendering:pixelated;min-height:max(390px,27.08*var(--vw))">
+    <div style="padding:36px clamp(20px,5*var(--vw),48px) 0"><div style="max-width:1248px;margin:0 auto;display:flex;align-items:flex-start;gap:24px">
+      <span aria-hidden="true" style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:clamp(120px,15*var(--vw),216px);line-height:.8;color:transparent;-webkit-text-stroke:2px #A98BC9;margin-left:-84px;letter-spacing:.02em">02</span>
+      <h2 style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:clamp(72px,11*var(--vw),158px);line-height:.86;letter-spacing:.005em;color:#F3EFE2;margin:0 0 0 -8px">ANNA CODES</h2>
+    </div></div>
+  </div>
+  <div style="padding:40px clamp(20px,5*var(--vw),48px) 104px"><div style="max-width:1248px;margin:0 auto">
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px">
+      <p style="margin:0;max-width:600px;font-size:23px;line-height:1.4">I film the builds I'd be doing anyway, including the parts where they break.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:12px"><a href="https://www.youtube.com/@AnnaCodesStuff" target="_blank" rel="noopener" aria-label="Anna Codes on YouTube" style="display:flex;align-items:center;justify-content:center;width:60px;height:56px;color:#F3EFE2"><svg viewBox="0 0 24 24" width="56" height="56" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg></a><a href="https://www.instagram.com/anna.codes.stuff/" target="_blank" rel="noopener" aria-label="Anna Codes on Instagram" style="display:flex;align-items:center;justify-content:center;width:56px;height:56px;color:#F3EFE2"><svg viewBox="0 0 24 24" width="44" height="44" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M7 0h10a7 7 0 0 1 7 7v10a7 7 0 0 1-7 7H7a7 7 0 0 1-7-7V7a7 7 0 0 1 7-7zM7 2.2A4.8 4.8 0 0 0 2.2 7v10A4.8 4.8 0 0 0 7 21.8h10a4.8 4.8 0 0 0 4.8-4.8V7A4.8 4.8 0 0 0 17 2.2zM12 5.8a6.2 6.2 0 1 1 0 12.4a6.2 6.2 0 1 1 0-12.4zM12 8a4 4 0 1 0 0 8a4 4 0 1 0 0-8zM18.4 4.2a1.4 1.4 0 1 1 0 2.8a1.4 1.4 0 1 1 0-2.8z"></path></svg></a></div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:36px 32px;margin-top:48px">
+      <a href="https://www.youtube.com/watch?v=alaKNJ9F9E4" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:#F3EFE2"><img src="img/video-homelab.jpg" alt="" style="display:block;width:100%;aspect-ratio:16/9;object-fit:cover;box-sizing:border-box;border:6px solid #17132F;outline:3px solid #74429A;background:#3A2C68">
+        <p style="margin:18px 0 0;font-family:'Pixelify Sans',monospace;font-size:16px;color:#F5A08E">Home Lab</p><p style="margin:4px 0 0;font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:30px;line-height:1.02;letter-spacing:.01em">I Built a Home Lab by Raiding the Trash at Work</p></a>
+      <a href="https://www.youtube.com/watch?v=XRzRGNPaGt8" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:#F3EFE2"><img src="img/video-inboxwhiz.jpg" alt="" style="display:block;width:100%;aspect-ratio:16/9;object-fit:cover;box-sizing:border-box;border:6px solid #17132F;outline:3px solid #74429A;background:#3A2C68">
+        <p style="margin:18px 0 0;font-family:'Pixelify Sans',monospace;font-size:16px;color:#F5A08E">InboxWhiz</p><p style="margin:4px 0 0;font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:30px;line-height:1.02;letter-spacing:.01em">I Open-Sourced My Failed Chrome Extension… But Did Not Expect This</p></a>
+      <a href="https://www.youtube.com/watch?v=Iouhc5LHhjA" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:#F3EFE2"><img src="img/video-lensly.jpg" alt="" style="display:block;width:100%;aspect-ratio:16/9;object-fit:cover;box-sizing:border-box;border:6px solid #17132F;outline:3px solid #74429A;background:#3A2C68">
+        <p style="margin:18px 0 0;font-family:'Pixelify Sans',monospace;font-size:16px;color:#F5A08E">Lensly</p><p style="margin:4px 0 0;font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:30px;line-height:1.02;letter-spacing:.01em">I Built &amp; Published My First iOS App: Here’s What I’d Never Do Again</p></a>
+    </div>
+    
+  </div></div>
+</section>
 
-  <footer>
-    <p>&copy; 2024-2025 Anna Stefaniv Oickle</p>
+<section id="contact" style="padding:128px clamp(20px,5*var(--vw),48px) 0"><div style="max-width:1248px;margin:0 auto">
+  <div style="position:relative;display:flex;flex-wrap:wrap;align-items:flex-start;gap:8px 24px">
+    <span aria-hidden="true" style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:clamp(120px,15*var(--vw),216px);line-height:.8;color:transparent;-webkit-text-stroke:2px #CBC6B1;margin-left:-84px;letter-spacing:.02em">03</span>
+    <h2 style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:clamp(72px,11*var(--vw),158px);line-height:.86;letter-spacing:.005em;color:#6A8773;margin:0 0 0 -8px">Say hello</h2>
+    <p style="flex:1 1 260px;margin:4px 0 0;border-top:2px solid #B9BFA9;padding-top:8px;display:flex;justify-content:space-between;gap:16px;font-family:'Pixelify Sans',monospace;font-size:17px;letter-spacing:.06em;color:#5F6A5E"><span>Pick a mailbox</span></p>
+  </div>
+  <div style="position:relative;display:flex;justify-content:center;gap:clamp(24px,8*var(--vw),96px);margin-top:64px">
+      <div aria-hidden="true" style="position:absolute;left:0;right:0;top:160px;height:4px;background:#A89C84"></div>
+      
+      <a href="mailto:annacodes.sponsorships@gmail.com" style="display:block;position:relative;text-align:center;text-decoration:none"><img src="img/mb_green.png" alt="" style="display:block;width:104px;height:160px;margin:0 auto;image-rendering:pixelated;">
+        <span style="display:block;padding-top:18px"><span style="display:block;font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:30px;line-height:1;letter-spacing:.01em">BRANDS</span><span style="display:block;margin-top:6px;font-size:16px;text-decoration:underline;text-underline-offset:4px">Sponsorships inbox</span></span></a>
+      <a href="mailto:anna.stefaniv.oickle@gmail.com" style="display:block;position:relative;text-align:center;text-decoration:none"><img src="img/mb_gold.png" alt="" style="display:block;width:104px;height:160px;margin:0 auto;image-rendering:pixelated;">
+        <span style="display:block;padding-top:18px"><span style="display:block;font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:30px;line-height:1;letter-spacing:.01em">ANYTHING ELSE</span><span style="display:block;margin-top:6px;font-size:16px;text-decoration:underline;text-underline-offset:4px">Straight to me</span></span></a>
+      
+      
+  </div>
+</div></section>
 
-  </footer>
+<footer style="margin-top:112px;background:#33292F;color:#E9E4D4;padding:26px clamp(20px,5*var(--vw),48px)"><div style="max-width:1248px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 32px;font-family:'Pixelify Sans',monospace;font-size:16px"><span><span style="font-family:'Press Start 2P',monospace;font-size:13px;line-height:1;position:relative;top:1px">©</span>&nbsp;2026 Anna Stefaniv Oickle</span><span style="display:flex;flex-wrap:wrap;gap:0 22px"><a href="https://www.youtube.com/@AnnaCodesStuff" target="_blank" rel="noopener" style="color:#E9E4D4">YouTube</a><a href="https://www.instagram.com/anna.codes.stuff/" target="_blank" rel="noopener" style="color:#E9E4D4">Instagram</a><a href="https://github.com/anna-st-40" target="_blank" rel="noopener" style="color:#E9E4D4">GitHub</a><a href="https://www.linkedin.com/in/anna-stefaniv/" target="_blank" rel="noopener" style="color:#E9E4D4">LinkedIn</a></span></div></footer>
+</div>
+<script>
+const root = document.documentElement;
+for (const a of document.querySelectorAll('[data-room]')) {
+  const key = '--room-' + a.dataset.room;
+  for (const e of ['mouseenter', 'focus']) a.addEventListener(e, () => root.style.setProperty(key, '#F2C94C'));
+  for (const e of ['mouseleave', 'blur']) a.addEventListener(e, () => root.style.removeProperty(key));
+}
 
-
+// Links to a section glide there quickly. To change the speed, edit SCROLL_MS (thousandths of a second).
+const SCROLL_MS = 350;
+let glide = 0;
+const stopGlide = () => cancelAnimationFrame(glide);
+for (const e of ['wheel', 'touchstart', 'pointerdown', 'keydown']) addEventListener(e, stopGlide, { passive: true });
+for (const a of document.querySelectorAll('a[href^="#"]')) a.addEventListener('click', e => {
+  const target = document.getElementById(a.hash.slice(1));
+  if (!target || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  e.preventDefault();
+  stopGlide();
+  const from = scrollY;
+  if (location.hash !== a.hash) history.pushState(null, '', a.hash);
+  target.scrollIntoView();  // let the browser work out where the section sits, then start from here
+  const to = scrollY;
+  scrollTo(0, from);
+  target.tabIndex = -1;     // keyboard users carry on from the section they went to
+  target.style.outline = 'none';
+  target.focus({ preventScroll: true });
+  const start = performance.now();
+  const step = now => {
+    const p = Math.min(1, Math.max(0, (now - start) / SCROLL_MS));
+    scrollTo(0, from + (to - from) * (1 - (1 - p) ** 3));
+    if (p < 1) glide = requestAnimationFrame(step);
+  };
+  glide = requestAnimationFrame(step);
+});
+</script>
 </body>
-
 </html>
