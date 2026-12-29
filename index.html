@@ -14,13 +14,70 @@ body{margin:0}
 a{color:#33292F}a:hover{color:#A3452A}
 .dusk{background:#2A2355 url('img/dusk.png') center bottom / max(100%,1440px) auto no-repeat}
 a:focus-visible,button:focus-visible{outline:3px solid #C9603F;outline-offset:3px}
+/* Phones and tablets only. Anything wider than 900px never sees these rules. */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+@media (max-width:900px){
+.num{margin-left:0!important}
+.side{flex:1 1 100%!important;max-width:none!important;flex-direction:row!important;gap:32px!important}
+.side>article{flex:1 1 0;min-width:0}
+.vgrid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:20px!important}
+.vgrid a p:last-child{font-size:25px!important}
+}
+@media (max-width:699px){
+.hi{font-size:min(calc((100*var(--vw) - 40px) / 3.9),130px)!important;margin-top:18px!important}
+.hero{flex-direction:column;align-items:stretch!important;gap:28px!important}
+.hero-text{display:contents!important}
+.house{order:1;flex:none!important;width:auto;margin:0 -12px!important}
+.house img{width:100%!important}
+.hero-text>nav{order:2}
+.intro{margin-top:16px!important;max-width:none!important;font-size:19px!important}
+.btns{gap:10px!important;margin-top:22px!important}
+.btns a{flex:1 1 auto;text-align:center;white-space:nowrap;padding:12px 10px!important;border:2px solid #A3452A;font-size:clamp(15px,4.1*var(--vw),16px)}
+.btns a+a{border-color:#33292F}
+.hero-text li a{gap:10px!important;padding:11px 0!important}
+.hero-text li a span:first-child{flex-basis:28px!important}
+.hero-text li a span:last-child{font-size:14px!important;text-wrap:balance}
+.first{padding-bottom:24px!important}
+.sec-pad{padding-top:56px!important}
+.head{gap:12px!important}
+.num,.sec{font-size:clamp(54px,17*var(--vw),84px)!important;line-height:.86!important}
+.num{-webkit-text-stroke-width:1.5px!important;letter-spacing:0!important}
+.sec{margin-left:0!important}
+.lead{margin-top:36px!important}
+#memoryvault p[style*="19px"],#homelab p[style*="19px"]{font-size:17px!important}
+.side{flex-direction:column!important;gap:44px!important}
+.side img{width:100%!important}
+#homelab{margin-top:56px!important}
+/* crop the office tower off the left of the Home Lab picture */
+#homelab>div:first-child img{width:141.641%!important;max-width:none!important;margin-left:-41.641%}
+#homelab>div+div{gap:0 48px!important}
+#homelab>div+div>div+div{padding-top:0!important;flex-basis:100%!important}
+#more-projects{margin-top:72px!important}
+.more{grid-template-columns:minmax(0,1fr)!important;gap:36px!important}
+.more>article{display:grid!important;grid-template-columns:88px minmax(0,1fr);column-gap:18px;align-content:start}
+.more>article>*{grid-column:2}
+.more>article>div:first-child{grid-column:1;grid-row:1/span 6;height:auto!important;align-items:flex-start!important}
+.more>article>div:first-child img{width:88px!important}
+.more>article>div:nth-child(2){margin-top:0!important}
+.more h4{font-size:29px!important;margin-top:12px!important}
+.links{margin-top:6px!important}
+.links a{padding:10px 0!important}
+#videos{margin-top:72px!important}
+.vids{padding-bottom:64px!important}
+.vgrid{grid-template-columns:minmax(0,1fr)!important;gap:36px!important}
+.vgrid a p:last-child{font-size:30px!important}
+#contact{padding-top:64px!important}
+.foot{margin-top:72px!important}
+.foot a{display:inline-block;padding:10px 0}
+}
+/* end phones and tablets */
 </style>
 </head>
 <body>
 <div id="top" style="background:#EFEBDE;color:#33292F;font-family:'DM Sans',system-ui,sans-serif;font-size:17px;line-height:1.5;overflow:hidden">
 
 <section style="background:#EFEBDE;color:#33292F">
-  <div style="max-width:1344px;margin:0 auto;padding:22px clamp(20px,5*var(--vw),48px) 56px">
+  <div class="first" style="max-width:1344px;margin:0 auto;padding:22px clamp(20px,5*var(--vw),48px) 56px">
     <header style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px;font-family:'Pixelify Sans',monospace;font-size:18px">
       <nav style="display:flex;flex-wrap:wrap;gap:0 26px">
         <a href="#projects" style="padding:11px 0;text-decoration:none;color:#33292F">Projects</a>
@@ -28,13 +85,13 @@ a:focus-visible,button:focus-visible{outline:3px solid #C9603F;outline-offset:3p
         <a href="#contact" style="padding:11px 0;text-decoration:none;color:#33292F">Contact</a>
       </nav>
     </header>
-    <h1 style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:clamp(72px,17*var(--vw),246px);line-height:.84;letter-spacing:-.005em;color:#C9603F;margin:36px 0 0;white-space:nowrap">Hi, I'm Anna.</h1>
-    <div style="display:flex;flex-wrap:wrap;gap:32px 40px;align-items:flex-end">
-      <div style="flex:1 1 400px;align-self:stretch;display:flex;flex-direction:column;justify-content:space-between;gap:48px;padding-top:14px;padding-bottom:15px">
+    <h1 class="hi" style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:clamp(72px,17*var(--vw),246px);line-height:.84;letter-spacing:-.005em;color:#C9603F;margin:36px 0 0;white-space:nowrap">Hi, I'm Anna.</h1>
+    <div class="hero" style="display:flex;flex-wrap:wrap;gap:32px 40px;align-items:flex-end">
+      <div class="hero-text" style="flex:1 1 400px;align-self:stretch;display:flex;flex-direction:column;justify-content:space-between;gap:48px;padding-top:14px;padding-bottom:15px">
         <div>
           
-          <div style="margin:44px 0 0;max-width:440px;font-size:21px;line-height:1.45">I'm a software developer who has a habit of turning every minor inconvenience into an engineering project.<div><br></div><div>Sometimes I make videos about them.</div></div>
-          <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:28px">
+          <div class="intro" style="margin:44px 0 0;max-width:440px;font-size:21px;line-height:1.45">I'm a software developer who has a habit of turning every minor inconvenience into an engineering project.<div><br></div><div>Sometimes I make videos about them.</div></div>
+          <div class="btns" style="display:flex;flex-wrap:wrap;gap:12px;margin-top:28px">
             <a href="#projects" style="padding:14px 20px;background:#A3452A;color:#FFFFFF;text-decoration:none;font-weight:600">See the projects</a>
             <a href="https://www.youtube.com/@AnnaCodesStuff" target="_blank" rel="noopener" style="padding:12px 20px;border:2px solid #33292F;color:#33292F;text-decoration:none;font-weight:600">Watch on YouTube</a>
           </div>
@@ -50,7 +107,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #C9603F;outline-offset:3p
           </ul>
         </nav>
       </div>
-      <div style="flex:0 1 780px;position:relative;margin-top:clamp(-189px,calc(462px - 45*var(--vw)),0px);margin-right:-24px">
+      <div class="house" style="flex:0 1 780px;position:relative;margin-top:clamp(-189px,calc(462px - 45*var(--vw)),0px);margin-right:-24px">
         <img src="img/house.png" alt="Pixel art house in cutaway with Anna in each of five rooms: a video studio, a workshop, a server room, a library and a living room. A mailbox stands outside the front door." style="display: block; width: 780px; max-width: 100%; height: auto; image-rendering: pixelated">
         <a href="#videos" aria-label="The Studio" data-room="studio" style="position:absolute;left:27.69%;top:26.45%;width:39.23%;height:15.81%;box-sizing:border-box;border:4px solid var(--room-studio,transparent)"></a>
         <a href="#projects" aria-label="The Workshop" data-room="workshop" style="position:absolute;left:19.23%;top:47.10%;width:29.23%;height:18.71%;box-sizing:border-box;border:4px solid var(--room-workshop,transparent)"></a>
@@ -63,35 +120,35 @@ a:focus-visible,button:focus-visible{outline:3px solid #C9603F;outline-offset:3p
   </div>
 </section>
 
-<section id="projects" style="padding:96px clamp(20px,5*var(--vw),48px) 0"><div style="max-width:1248px;margin:0 auto">
-  <div style="position:relative;display:flex;flex-wrap:wrap;align-items:flex-start;gap:8px 24px">
-    <span aria-hidden="true" style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:clamp(120px,15*var(--vw),216px);line-height:.8;color:transparent;-webkit-text-stroke:2px #CBC6B1;margin-left:-84px;letter-spacing:.02em">01</span>
-    <h2 style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:clamp(72px,11*var(--vw),158px);line-height:.86;letter-spacing:.005em;color:#6A8773;margin:0 0 0 -8px">Projects</h2>
-    <p style="flex:1 1 260px;margin:4px 0 0;border-top:2px solid #B9BFA9;padding-top:8px;display:flex;justify-content:space-between;gap:16px;font-family:'Pixelify Sans',monospace;font-size:17px;letter-spacing:.06em;color:#5F6A5E"><span>Four projects, up close</span></p>
+<section id="projects" class="sec-pad" style="padding:96px clamp(20px,5*var(--vw),48px) 0"><div style="max-width:1248px;margin:0 auto">
+  <div class="head" style="position:relative;display:flex;flex-wrap:wrap;align-items:flex-start;gap:8px 24px">
+    <span aria-hidden="true" class="num" style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:clamp(120px,15*var(--vw),216px);line-height:.8;color:transparent;-webkit-text-stroke:2px #CBC6B1;margin-left:-84px;letter-spacing:.02em">01</span>
+    <h2 class="sec" style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:clamp(72px,11*var(--vw),158px);line-height:.86;letter-spacing:.005em;color:#6A8773;margin:0 0 0 -8px">Projects</h2>
+    <div aria-hidden="true" style="flex:1 1 260px;margin:4px 0 0;border-top:2px solid #B9BFA9"></div>
   </div>
-  <div style="display:flex;flex-wrap:wrap;gap:48px 32px;margin-top:56px;align-items:flex-start">
+  <div class="lead" style="display:flex;flex-wrap:wrap;gap:48px 32px;margin-top:56px;align-items:flex-start">
     <article id="memoryvault" style="flex:1 1 756px;max-width:790px">
-      <div style="display:flex;gap:8px;align-items:flex-start"><img src="img/memory.png" alt="Pixel art: two people on a sofa watch an old home video of children flying a kite, with a search bar reading kite day" style="display:block;width:756px;max-width:100%;height:auto;image-rendering:pixelated;flex:0 1 auto;min-width:0"><div aria-hidden="true" style="display:flex;flex-direction:column;gap:5px;flex:none"><span style="display:block;width:18px;height:14px;background:#1D1735"></span><span style="display:block;width:18px;height:34px;background:#E9604F"></span><span style="display:block;width:18px;height:96px;background:#A8659A"></span></div></div>
+      <div style="display:flex;gap:8px;align-items:flex-start"><img src="img/memory.png" alt="Pixel art: two people on a sofa watch an old home video of children flying a kite, with a search bar reading kite day" style="display:block;width:756px;max-width:100%;height:auto;image-rendering:pixelated;flex:0 1 auto;min-width:0"></div>
       <p style="margin:16px 0 0;font-family:'Pixelify Sans',monospace;font-size:17px;letter-spacing:.04em;color:#A3452A">MemoryVault <span style="color:#5F6A5E">/ open source</span></p>
       <h3 style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:clamp(40px,8*var(--vw),64px);line-height:.98;letter-spacing:.01em;margin:6px 0 10px;text-wrap:balance">What if I could search my entire childhood?</h3>
       <p style="margin:0;max-width:620px;font-size:19px">I built a self-hosted video library for years of video diaries, complete with automatic transcription, semantic search, and an interactive map that groups similar memories together.</p>
       <p style="margin:10px 0 0;font-family:'Pixelify Sans',monospace;font-size:16px;color:#5F6A5E">Python, FastAPI, Docker, WhisperX</p>
-      <div style="display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:14px;font-weight:600;font-size:16px"><a href="https://www.youtube.com/playlist?list=PLMxvlZgcDLSk" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Watch the devlogs</a><a href="https://github.com/anna-st-40/memoryvault" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Source code</a></div>
+      <div class="links" style="display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:14px;font-weight:600;font-size:16px"><a href="https://www.youtube.com/playlist?list=PLMxvlZgcDLSk" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Watch the devlogs</a><a href="https://github.com/anna-st-40/memoryvault" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Source code</a></div>
     </article>
-    <div style="flex:1 1 380px;max-width:426px;display:flex;flex-direction:column;gap:40px">
+    <div class="side" style="flex:1 1 380px;max-width:426px;display:flex;flex-direction:column;gap:40px">
       <article id="algopattern">
         <img src="img/bus.png" alt="Pixel art: someone practising on a phone at a bus stop with five minutes on the clock" style="display:block;width:420px;max-width:100%;height:auto;image-rendering:pixelated;">
         <p style="margin:16px 0 0;font-family:'Pixelify Sans',monospace;font-size:17px;letter-spacing:.04em;color:#A3452A">AlgoPattern <span style="color:#5F6A5E">/ mobile app</span></p>
         <h3 style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:36px;line-height:.98;letter-spacing:.01em;margin:6px 0 10px;text-wrap:balance">Can interview practice fit into five spare minutes?</h3>
         <p style="margin:0">A mobile app that teaches you to recognize LeetCode patterns through short, interactive exercises. Available on iOS and Android.</p>
-        <div style="display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:14px;font-weight:600;font-size:16px"><a href="https://algopattern.app/" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Try the app</a></div>
+        <div class="links" style="display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:14px;font-weight:600;font-size:16px"><a href="https://algopattern.app/" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Try the app</a></div>
       </article>
       <article id="gemdb">
         <img src="img/gems.png" alt="Pixel art: a cave where glowing crystals form a rising bar chart" style="display:block;width:420px;max-width:100%;height:auto;image-rendering:pixelated;">
         <p style="margin:16px 0 0;font-family:'Pixelify Sans',monospace;font-size:17px;letter-spacing:.04em;color:#A3452A">GemDB Stats <span style="color:#5F6A5E">/ professional work</span></p>
         <h3 style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:36px;line-height:.98;letter-spacing:.01em;margin:6px 0 10px;text-wrap:balance">How do you make database performance understandable?</h3>
         <p style="margin:0">A database monitoring tool I built an AI assistant into during my internship at GemTalk Systems.</p>
-        <div style="display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:14px;font-weight:600;font-size:16px"><a href="https://www.youtube.com/watch?v=DCsP5PFCHWo" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Case study</a><a href="https://github.com/GemTalk/GemDB_Stats" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Source code</a></div>
+        <div class="links" style="display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:14px;font-weight:600;font-size:16px"><a href="https://www.youtube.com/watch?v=DCsP5PFCHWo" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Case study</a><a href="https://github.com/GemTalk/GemDB_Stats" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Source code</a></div>
       </article>
     </div>
   </div>
@@ -99,7 +156,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #C9603F;outline-offset:3p
     <div style="overflow:hidden"><img src="img/street.png" alt="Pixel art street: an office, an e-waste bin piled with old computers, a person wheeling some away, and a brick house with a server rack" style="display:block;width:1248px;max-width:100%;height:auto;image-rendering:pixelated;"></div>
     <div style="display:flex;flex-wrap:wrap;gap:8px 48px;align-items:flex-start;margin-top:8px">
       <div style="flex:1 1 760px"><p style="margin:16px 0 0;font-family:'Pixelify Sans',monospace;font-size:17px;letter-spacing:.04em;color:#A3452A">Home Lab</p><h3 style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:clamp(40px,8*var(--vw),58px);line-height:.98;letter-spacing:.01em;margin:6px 0 10px;text-wrap:balance">How much of the cloud can I replace with discarded computers?</h3></div>
-      <div style="flex:1 1 320px;padding-top:20px"><p style="margin:0;font-size:19px">The office was throwing out old machines. I took them home, and now they run my own projects.</p><div style="display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:14px;font-weight:600;font-size:16px"><a href="https://www.youtube.com/watch?v=alaKNJ9F9E4" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Watch the video</a></div></div>
+      <div style="flex:1 1 320px;padding-top:20px"><p style="margin:0;font-size:19px">The office was throwing out old machines. I took them home, and now they run my own projects.</p><div class="links" style="display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:14px;font-weight:600;font-size:16px"><a href="https://www.youtube.com/watch?v=alaKNJ9F9E4" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Watch the video</a></div></div>
     </div>
   </article>
   <div id="more-projects" style="margin-top:112px;scroll-margin-top:32px">
@@ -107,14 +164,14 @@ a:focus-visible,button:focus-visible{outline:3px solid #C9603F;outline-offset:3p
     <h3 style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:clamp(48px,6*var(--vw),84px);line-height:.86;letter-spacing:.005em;color:#6A8773;margin:0">More projects</h3>
     <p style="flex:1 1 260px;margin:4px 0 0;border-top:2px solid #B9BFA9;padding-top:8px;font-family:'Pixelify Sans',monospace;font-size:17px;letter-spacing:.06em;color:#5F6A5E">From the archive</p>
   </div>
-  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,264px),1fr));gap:56px 24px;margin-top:40px">
+  <div class="more" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,264px),1fr));gap:56px 24px;margin-top:40px">
       <article style="display:flex;flex-direction:column">
         <div style="display:flex;align-items:flex-end;gap:8px;height:176px"><img src="img/lens.png" alt="Lensly" style="display:block;width:176px;max-width:100%;height:auto;image-rendering:pixelated;flex:none"></div>
         <div style="margin-top:14px"><div aria-hidden="true" style="display:flex;flex-direction:row;gap:5px;flex:none"><span style="display:block;height:12px;width:14px;background:#33292F"></span><span style="display:block;height:12px;width:34px;background:#C9603F"></span><span style="display:block;height:12px;width:96px;background:#5FA6C4"></span></div></div>
         <h4 style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:32px;line-height:1;letter-spacing:.01em;margin:14px 0 6px">Lensly</h4>
         <p style="margin:0">I kept forgetting when to replace my contacts, so I built a better system.</p>
         <p style="margin:8px 0 0;font-family:'Pixelify Sans',monospace;font-size:16px;color:#5F6A5E">iOS app</p>
-        <div style="display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:14px;font-weight:600;font-size:16px"><a href="https://apps.apple.com/us/app/lensly-contact-lens-tracker/id6749588331" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">App Store</a></div>
+        <div class="links" style="display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:14px;font-weight:600;font-size:16px"><a href="https://apps.apple.com/us/app/lensly-contact-lens-tracker/id6749588331" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">App Store</a></div>
       </article>
       <article style="display:flex;flex-direction:column">
         <div style="display:flex;align-items:flex-end;gap:8px;height:176px"><img src="img/mail.png" alt="InboxWhiz" style="display:block;width:176px;max-width:100%;height:auto;image-rendering:pixelated;flex:none"></div>
@@ -122,7 +179,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #C9603F;outline-offset:3p
         <h4 style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:32px;line-height:1;letter-spacing:.01em;margin:14px 0 6px">InboxWhiz</h4>
         <p style="margin:0">Can I automate my way out of an overflowing inbox?</p>
         <p style="margin:8px 0 0;font-family:'Pixelify Sans',monospace;font-size:16px;color:#5F6A5E">Chrome extension, open source</p>
-        <div style="display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:14px;font-weight:600;font-size:16px"><a href="https://chromewebstore.google.com/detail/inboxwhiz-bulk-unsubscrib/bjcegpgebdbhkkhngbahpfjfolcmkpma" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Try it</a><a href="https://github.com/InboxWhiz/gmail-declutter-extension" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Code</a></div>
+        <div class="links" style="display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:14px;font-weight:600;font-size:16px"><a href="https://chromewebstore.google.com/detail/inboxwhiz-bulk-unsubscrib/bjcegpgebdbhkkhngbahpfjfolcmkpma" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Try it</a><a href="https://github.com/InboxWhiz/gmail-declutter-extension" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Code</a></div>
       </article>
       <article style="display:flex;flex-direction:column">
         <div style="display:flex;align-items:flex-end;gap:8px;height:176px"><img src="img/octo.png" alt="OAP Tank Monitor" style="display:block;width:176px;max-width:100%;height:auto;image-rendering:pixelated;flex:none"></div>
@@ -130,7 +187,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #C9603F;outline-offset:3p
         <h4 style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:32px;line-height:1;letter-spacing:.01em;margin:14px 0 6px">OAP Tank Monitor</h4>
         <p style="margin:0">Ocean acidification research, monitored remotely.</p>
         <p style="margin:8px 0 0;font-family:'Pixelify Sans',monospace;font-size:16px;color:#5F6A5E">open-source contribution</p>
-        <div style="display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:14px;font-weight:600;font-size:16px"><a href="https://open-acidification.github.io/" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Learn more</a><a href="https://github.com/Open-Acidification/TankController" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Code</a></div>
+        <div class="links" style="display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:14px;font-weight:600;font-size:16px"><a href="https://open-acidification.github.io/" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Learn more</a><a href="https://github.com/Open-Acidification/TankController" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Code</a></div>
       </article>
       <article style="display:flex;flex-direction:column">
         <div style="display:flex;align-items:flex-end;gap:8px;height:176px"><img src="img/maps.png" alt="WWU Maps" style="display:block;width:176px;max-width:100%;height:auto;image-rendering:pixelated;flex:none"></div>
@@ -138,7 +195,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #C9603F;outline-offset:3p
         <h4 style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:32px;line-height:1;letter-spacing:.01em;margin:14px 0 6px">WWU Maps</h4>
         <p style="margin:0">Find your way around campus with just a classroom number.</p>
         <p style="margin:8px 0 0;font-family:'Pixelify Sans',monospace;font-size:16px;color:#5F6A5E">class team project</p>
-        <div style="display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:14px;font-weight:600;font-size:16px"><a href="https://github.com/wwu-cs450/WWU-Maps" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Code</a></div>
+        <div class="links" style="display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:14px;font-weight:600;font-size:16px"><a href="https://github.com/wwu-cs450/WWU-Maps" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Code</a></div>
       </article>
       <article style="display:flex;flex-direction:column">
         <div style="display:flex;align-items:flex-end;gap:8px;height:176px"><img src="img/nodes.png" alt="n8n YNAB Nodes" style="display:block;width:176px;max-width:100%;height:auto;image-rendering:pixelated;flex:none"></div>
@@ -146,14 +203,14 @@ a:focus-visible,button:focus-visible{outline:3px solid #C9603F;outline-offset:3p
         <h4 style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:32px;line-height:1;letter-spacing:.01em;margin:14px 0 6px">n8n YNAB Nodes</h4>
         <p style="margin:0">The budgeting app I use, plugged into n8n workflows.</p>
         <p style="margin:8px 0 0;font-family:'Pixelify Sans',monospace;font-size:16px;color:#5F6A5E">n8n community node</p>
-        <div style="display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:14px;font-weight:600;font-size:16px"><a href="https://www.npmjs.com/package/n8n-nodes-ynab-api" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">npm</a><a href="https://github.com/anna-st-40/n8n-nodes-ynab" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Code</a></div>
+        <div class="links" style="display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:14px;font-weight:600;font-size:16px"><a href="https://www.npmjs.com/package/n8n-nodes-ynab-api" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">npm</a><a href="https://github.com/anna-st-40/n8n-nodes-ynab" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Code</a></div>
       </article><article style="display:flex;flex-direction:column">
         <div style="display:flex;align-items:flex-end;gap:8px;height:176px"><img src="img/tile.png" alt="Image Tiling" style="display:block;width:176px;max-width:100%;height:auto;image-rendering:pixelated;flex:none"></div>
         <div style="margin-top:14px"><div aria-hidden="true" style="display:flex;flex-direction:row;gap:5px;flex:none"><span style="display:block;height:12px;width:14px;background:#F9CC93"></span><span style="display:block;height:12px;width:34px;background:#4F7F8F"></span><span style="display:block;height:12px;width:96px;background:#F2955B"></span></div></div>
         <h4 style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:32px;line-height:1;letter-spacing:.01em;margin:14px 0 6px">Image Tiling</h4>
         <p style="margin:0">Any picture, rebuilt as a tile pattern in a few colours using k-means.</p>
         <p style="margin:8px 0 0;font-family:'Pixelify Sans',monospace;font-size:16px;color:#5F6A5E">Python script + HTML interface<br></p>
-        <div style="display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:14px;font-weight:600;font-size:16px"><a href="https://anna-st-40.github.io/image_tiling/" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Try it</a><a href="https://github.com/anna-st-40/image_tiling" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Code</a></div>
+        <div class="links" style="display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:14px;font-weight:600;font-size:16px"><a href="https://anna-st-40.github.io/image_tiling/" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Try it</a><a href="https://github.com/anna-st-40/image_tiling" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Code</a></div>
       </article>
       <article style="display:flex;flex-direction:column">
         <div style="display:flex;align-items:flex-end;gap:8px;height:176px"><img src="img/miselink.png" alt="MiseLink" style="display:block;width:176px;max-width:100%;height:auto;image-rendering:pixelated;flex:none"></div>
@@ -161,7 +218,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #C9603F;outline-offset:3p
         <h4 style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:32px;line-height:1;letter-spacing:.01em;margin:14px 0 6px">MiseLink</h4>
         <p style="margin:0">Split one grocery order into the right budget categories.</p>
         <p style="margin:8px 0 0;font-family:'Pixelify Sans',monospace;font-size:16px;color:#5F6A5E">Chrome extension, open source</p>
-        <div style="display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:14px;font-weight:600;font-size:16px"><a href="https://github.com/anna-st-40/mise-link" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Code</a></div>
+        <div class="links" style="display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:14px;font-weight:600;font-size:16px"><a href="https://github.com/anna-st-40/mise-link" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Code</a></div>
       </article>
       <article style="display:flex;flex-direction:column">
         <div style="display:flex;align-items:flex-end;gap:8px;height:176px"><img src="img/sudoku.png" alt="Sudoku Book Generator" style="display:block;width:176px;max-width:100%;height:auto;image-rendering:pixelated;flex:none"></div>
@@ -169,7 +226,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #C9603F;outline-offset:3p
         <h4 style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:32px;line-height:1;letter-spacing:.01em;margin:14px 0 6px">Sudoku Book Generator</h4>
         <p style="margin:0">Generate puzzles (without AI) into a PDF book, complete with solutions.</p>
         <p style="margin:8px 0 0;font-family:'Pixelify Sans',monospace;font-size:16px;color:#5F6A5E">Python script</p>
-        <div style="display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:14px;font-weight:600;font-size:16px"><a href="https://github.com/anna-st-40/sudoku-book-generator" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Code</a></div>
+        <div class="links" style="display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:14px;font-weight:600;font-size:16px"><a href="https://github.com/anna-st-40/sudoku-book-generator" target="_blank" rel="noopener" style="padding:6px 0;text-underline-offset:4px">Code</a></div>
       </article>
       
   </div>
@@ -178,17 +235,17 @@ a:focus-visible,button:focus-visible{outline:3px solid #C9603F;outline-offset:3p
 
 <section id="videos" style="margin-top:128px;background:#2A2355;color:#F3EFE2">
   <div class="dusk" style="position:relative;image-rendering:pixelated;min-height:max(390px,27.08*var(--vw))">
-    <div style="padding:36px clamp(20px,5*var(--vw),48px) 0"><div style="max-width:1248px;margin:0 auto;display:flex;align-items:flex-start;gap:24px">
-      <span aria-hidden="true" style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:clamp(120px,15*var(--vw),216px);line-height:.8;color:transparent;-webkit-text-stroke:2px #A98BC9;margin-left:-84px;letter-spacing:.02em">02</span>
-      <h2 style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:clamp(72px,11*var(--vw),158px);line-height:.86;letter-spacing:.005em;color:#F3EFE2;margin:0 0 0 -8px">ANNA CODES</h2>
+    <div style="padding:36px clamp(20px,5*var(--vw),48px) 0"><div class="head" style="max-width:1248px;margin:0 auto;display:flex;align-items:flex-start;gap:24px">
+      <span aria-hidden="true" class="num" style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:clamp(120px,15*var(--vw),216px);line-height:.8;color:transparent;-webkit-text-stroke:2px #A98BC9;margin-left:-84px;letter-spacing:.02em">02</span>
+      <h2 class="sec" style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:clamp(72px,11*var(--vw),158px);line-height:.86;letter-spacing:.005em;color:#F3EFE2;margin:0 0 0 -8px">ANNA CODES</h2>
     </div></div>
   </div>
-  <div style="position:relative;margin-top:-30px;padding:0 clamp(20px,5*var(--vw),48px) 104px"><div style="max-width:1248px;margin:0 auto">
+  <div class="vids" style="position:relative;margin-top:-30px;padding:0 clamp(20px,5*var(--vw),48px) 104px"><div style="max-width:1248px;margin:0 auto">
     <div style="display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:flex-end;gap:24px">
       
       <div style="display:flex;flex-wrap:wrap;gap:12px"><a href="https://www.youtube.com/@AnnaCodesStuff" target="_blank" rel="noopener" aria-label="Anna Codes on YouTube" style="display:flex;align-items:center;justify-content:center;width:60px;height:56px;color:#F3EFE2"><svg viewBox="0 0 24 24" width="56" height="56" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg></a><a href="https://www.instagram.com/anna.codes.stuff/" target="_blank" rel="noopener" aria-label="Anna Codes on Instagram" style="display:flex;align-items:center;justify-content:center;width:56px;height:56px;color:#F3EFE2"><svg viewBox="0 0 24 24" width="44" height="44" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M7 0h10a7 7 0 0 1 7 7v10a7 7 0 0 1-7 7H7a7 7 0 0 1-7-7V7a7 7 0 0 1 7-7zM7 2.2A4.8 4.8 0 0 0 2.2 7v10A4.8 4.8 0 0 0 7 21.8h10a4.8 4.8 0 0 0 4.8-4.8V7A4.8 4.8 0 0 0 17 2.2zM12 5.8a6.2 6.2 0 1 1 0 12.4a6.2 6.2 0 1 1 0-12.4zM12 8a4 4 0 1 0 0 8a4 4 0 1 0 0-8zM18.4 4.2a1.4 1.4 0 1 1 0 2.8a1.4 1.4 0 1 1 0-2.8z"></path></svg></a></div>
     </div>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:36px 32px;margin-top:34px">
+    <div class="vgrid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:36px 32px;margin-top:34px">
       <a href="https://www.youtube.com/watch?v=alaKNJ9F9E4" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:#F3EFE2"><img src="img/video-homelab.jpg" alt="" style="display:block;width:100%;aspect-ratio:16/9;object-fit:cover;box-sizing:border-box;border:6px solid #17132F;outline:3px solid #74429A;background:#3A2C68">
         <p style="margin:18px 0 0;font-family:'Pixelify Sans',monospace;font-size:16px;color:#F5A08E">Home Lab</p><p style="margin:4px 0 0;font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:30px;line-height:1.02;letter-spacing:.01em">I Built a Home Lab by Raiding the Trash at Work</p></a>
       <a href="https://www.youtube.com/watch?v=XRzRGNPaGt8" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:#F3EFE2"><img src="img/video-inboxwhiz.jpg" alt="" style="display:block;width:100%;aspect-ratio:16/9;object-fit:cover;box-sizing:border-box;border:6px solid #17132F;outline:3px solid #74429A;background:#3A2C68">
@@ -201,9 +258,9 @@ a:focus-visible,button:focus-visible{outline:3px solid #C9603F;outline-offset:3p
 </section>
 
 <section id="contact" style="padding:128px clamp(20px,5*var(--vw),48px) 0"><div style="max-width:1248px;margin:0 auto">
-  <div style="position:relative;display:flex;flex-wrap:wrap;align-items:flex-start;gap:8px 24px">
-    <span aria-hidden="true" style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:clamp(120px,15*var(--vw),216px);line-height:.8;color:transparent;-webkit-text-stroke:2px #CBC6B1;margin-left:-84px;letter-spacing:.02em">03</span>
-    <h2 style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:clamp(72px,11*var(--vw),158px);line-height:.86;letter-spacing:.005em;color:#6A8773;margin:0 0 0 -8px">Say hello</h2>
+  <div class="head" style="position:relative;display:flex;flex-wrap:wrap;align-items:flex-start;gap:8px 24px">
+    <span aria-hidden="true" class="num" style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:clamp(120px,15*var(--vw),216px);line-height:.8;color:transparent;-webkit-text-stroke:2px #CBC6B1;margin-left:-84px;letter-spacing:.02em">03</span>
+    <h2 class="sec" style="font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:clamp(72px,11*var(--vw),158px);line-height:.86;letter-spacing:.005em;color:#6A8773;margin:0 0 0 -8px">Say hello</h2>
     <p style="flex:1 1 260px;margin:4px 0 0;border-top:2px solid #B9BFA9;padding-top:8px;display:flex;justify-content:space-between;gap:16px;font-family:'Pixelify Sans',monospace;font-size:17px;letter-spacing:.06em;color:#5F6A5E"><span>Pick a mailbox</span></p>
   </div>
   <div style="position:relative;display:flex;justify-content:center;gap:clamp(24px,8*var(--vw),96px);margin-top:64px">
@@ -218,7 +275,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #C9603F;outline-offset:3p
   </div>
 </div></section>
 
-<footer style="margin-top:112px;background:#33292F;color:#E9E4D4;padding:26px clamp(20px,5*var(--vw),48px)"><div style="max-width:1248px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 32px;font-family:'Pixelify Sans',monospace;font-size:16px"><span><span style="font-family:'Press Start 2P',monospace;font-size:13px;line-height:1;position:relative;top:1px">©</span>&nbsp;2026 Anna Stefaniv Oickle</span><span style="display:flex;flex-wrap:wrap;gap:0 22px"><a href="https://www.youtube.com/@AnnaCodesStuff" target="_blank" rel="noopener" style="color:#E9E4D4">YouTube</a><a href="https://www.instagram.com/anna.codes.stuff/" target="_blank" rel="noopener" style="color:#E9E4D4">Instagram</a><a href="https://github.com/anna-st-40" target="_blank" rel="noopener" style="color:#E9E4D4">GitHub</a><a href="https://www.linkedin.com/in/anna-stefaniv/" target="_blank" rel="noopener" style="color:#E9E4D4">LinkedIn</a></span></div></footer>
+<footer class="foot" style="margin-top:112px;background:#33292F;color:#E9E4D4;padding:26px clamp(20px,5*var(--vw),48px)"><div style="max-width:1248px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 32px;font-family:'Pixelify Sans',monospace;font-size:16px"><span><span style="font-family:'Press Start 2P',monospace;font-size:13px;line-height:1;position:relative;top:1px">©</span>&nbsp;2026 Anna Stefaniv Oickle</span><span style="display:flex;flex-wrap:wrap;gap:0 22px"><a href="https://www.youtube.com/@AnnaCodesStuff" target="_blank" rel="noopener" style="color:#E9E4D4">YouTube</a><a href="https://www.instagram.com/anna.codes.stuff/" target="_blank" rel="noopener" style="color:#E9E4D4">Instagram</a><a href="https://github.com/anna-st-40" target="_blank" rel="noopener" style="color:#E9E4D4">GitHub</a><a href="https://www.linkedin.com/in/anna-stefaniv/" target="_blank" rel="noopener" style="color:#E9E4D4">LinkedIn</a></span></div></footer>
 </div>
 <script>
 const root = document.documentElement;
